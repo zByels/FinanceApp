@@ -1,0 +1,2 @@
+Arquivos originais recebidos no API(1).zip do professor, mantidos aqui sem alterações para consulta.
+A API ativa do aplicativo fica em ../finance_api/ e contém as adaptações necessárias ao Projeto Final.
