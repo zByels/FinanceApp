@@ -1,0 +1,9 @@
+FinanceApp - API PHP para WampServer
+
+1. Copie a pasta finance_api inteira para C:\wamp64\www\finance_api
+2. No phpMyAdmin, importe finance_api/database.sql
+3. Confira as credenciais MySQL em finance_api/conection.php (Wamp padrão: root e senha vazia).
+4. Teste no navegador: http://localhost/finance_api/
+   Deve retornar: {"success":true,"message":"FinanceApp API online"}
+
+ATENÇÃO: Este pacote é um backend separado. Antes de usar com o APK existente, confirme que os nomes de campos, rotas e formatos JSON correspondem às interfaces Retrofit do seu projeto. Se houver diferença, a API precisará ser ajustada para o contrato exato do app.
